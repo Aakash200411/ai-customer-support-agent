@@ -1,0 +1,38 @@
+
+[
+  {
+    "policy_id": "DELIVERY_001",
+    "topic": "delivery",
+    "title": "Delivery status information",
+    "content": "The support agent may report the order status, estimated delivery date, and recorded actual delivery date available in the order dataset. The dataset does not provide live parcel tracking. If the actual delivery date is missing, the agent must not claim that the order has been delivered.",
+    "demo_policy": true
+  },
+  {
+    "policy_id": "CANCEL_001",
+    "topic": "cancellation",
+    "title": "Cancellation requests",
+    "content": "The agent must check the recorded order status before discussing cancellation. The agent must not claim that an order has been canceled unless the order data confirms that status. Any cancellation action in the demo system requires human approval.",
+    "demo_policy": true
+  },
+  {
+    "policy_id": "REFUND_001",
+    "topic": "refund",
+    "title": "Refund requests",
+    "content": "The demo agent may explain that a refund request can be submitted for human review. The agent must not promise a refund amount, refund approval, or refund completion unless an authorized system record confirms it. Refund actions require human approval.",
+    "demo_policy": true
+  },
+  {
+    "policy_id": "RETURN_001",
+    "topic": "returns",
+    "title": "Product return requests",
+    "content": "The demo agent may collect the order ID and reason for a return request. The agent must not invent a return window, eligibility rule, shipping procedure, or refund timeline. A human support representative must review the request.",
+    "demo_policy": true
+  },
+  {
+    "policy_id": "DAMAGE_001",
+    "topic": "damaged product",
+    "title": "Damaged or incorrect products",
+    "content": "If a customer reports a damaged or incorrect product, the agent should acknowledge the issue and collect the order ID and a description of the problem. The agent may suggest providing photographs if the support team requests them. The agent must not guarantee replacement or refund approval.",
+    "demo_policy": true
+  }
+]

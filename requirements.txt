@@ -1,0 +1,17 @@
+# Core agent framework
+langchain-core==1.8.5
+langchain-groq==1.2.1
+langgraph==1.2.24
+
+# Data processing and validation
+pandas==3.1.1
+pydantic==2.14.4
+
+# Environment configuration
+python-dotenv==1.2.4
+
+# Development and testing
+pytest==9.2.0
+
+# Optional: Gemini connection test
+langchain-google-genai==4.5.3
